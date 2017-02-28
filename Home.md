@@ -1,0 +1,21 @@
+## Folder Structure
+
+- .gitignore
+- readme.md
+- contributing.md
+- learnbook.tex
+- learnbook.pdf
+- _texpackages_
+  - test
+- _chapters_
+  - _exampleclass_
+    - _tex_
+      - "*.tex documents"
+    - _alg_
+      - "algorithms used"
+    - _fig_
+      - "figures used"
+    - _tab_
+      - "tables used"
+    - exampleclass.tex
+    - exampleclass.pdf
